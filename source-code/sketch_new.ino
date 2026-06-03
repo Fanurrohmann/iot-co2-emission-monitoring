@@ -7,12 +7,12 @@
 #include <TimeLib.h>
 
 // WiFi Configuration
-const char* ssid = "Reno 8 pro";
-const char* password = "12345tok";
+const char* ssid = "YOUR_WIFI_SSID";
+const char* password = "YOUR_WIFI_PASSWORD";
 
 // Firebase Configuration
-#define FIREBASE_HOST "gas-emisi-project-default-rtdb.firebaseio.com" 
-#define FIREBASE_AUTH "r9P02NIsYGt2szrekkmfjyDrYAf8ARcYB7Kx0NXV" 
+#define FIREBASE_HOST "your-project-default-rtdb.firebaseio.com" 
+#define FIREBASE_AUTH "YOUR_FIREBASE_AUTH_TOKEN" 
 
 // Gas Sensor Configuration
 #define pinSensor A0
